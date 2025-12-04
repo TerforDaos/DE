@@ -1,0 +1,30 @@
+﻿<Window x:Class="ShoeStore.AdminPanelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Панель администратора - ООО «Обувь»" Height="700" Width="1200"
+        FontFamily="Times New Roman" Background="#FFFFFF">
+    <Grid Margin="20">
+        <TabControl>
+            <TabItem Header="Пользователи">
+                <DataGrid x:Name="UsersDataGrid" AutoGenerateColumns="True" 
+                          CanUserAddRows="True" CanUserDeleteRows="True"
+                          BorderBrush="#00FA9A" BorderThickness="1"/>
+            </TabItem>
+            <TabItem Header="Товары">
+                <DataGrid x:Name="ProductsDataGrid" AutoGenerateColumns="True" 
+                          CanUserAddRows="True" CanUserDeleteRows="True"
+                          BorderBrush="#00FA9A" BorderThickness="1"/>
+            </TabItem>
+            <TabItem Header="Заказы">
+                <DataGrid x:Name="OrdersDataGrid" AutoGenerateColumns="True" 
+                          CanUserAddRows="True" CanUserDeleteRows="True"
+                          BorderBrush="#00FA9A" BorderThickness="1"/>
+            </TabItem>
+            <TabItem Header="Точки доставки">
+                <DataGrid x:Name="DeliveryPointsDataGrid" AutoGenerateColumns="True" 
+                          CanUserAddRows="True" CanUserDeleteRows="True"
+                          BorderBrush="#00FA9A" BorderThickness="1"/>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>
